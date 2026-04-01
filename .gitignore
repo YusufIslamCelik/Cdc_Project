@@ -1,0 +1,21 @@
+# Şifreler ve Ortam Değişkenleri
+.env
+.env.local
+secret.txt
+
+# Python Sanal Ortam (Virtual Environment) Klasörleri
+venv/
+env/
+.venv/
+
+# Python Çalışma Zamanı (Cache) Dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Log Dosyaları (Eğer Python kodun hata fırlattığında log dosyası üretiyorsa)
+*.log
+
+# İşletim Sistemi Kalıntıları
+.DS_Store
+Thumbs.db

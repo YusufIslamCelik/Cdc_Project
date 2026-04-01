@@ -1,0 +1,126 @@
+[{
+  "_id": {
+    "$oid": "691e220211695351376b04e1"
+  },
+  "operation": "INSERT",
+  "table": "Orders",
+  "order_id": 1,
+  "customer_id": 1,
+  "product": "Laptop",
+  "amount": 1200.5,
+  "status": "Pending",
+  "changed_at": {
+    "$date": "2025-11-19T21:07:35.000Z"
+  },
+  "synced_at": {
+    "$date": "2025-11-19T20:01:06.135Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691e220211695351376b04e2"
+  },
+  "operation": "UPDATE",
+  "table": "Orders",
+  "order_id": 1,
+  "customer_id": 1,
+  "product": "Laptop",
+  "amount": 1200.5,
+  "status": "Shipped",
+  "changed_at": {
+    "$date": "2025-11-19T21:08:42.000Z"
+  },
+  "synced_at": {
+    "$date": "2025-11-19T20:01:06.186Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691e220211695351376b04e3"
+  },
+  "operation": "DELETE",
+  "table": "Orders",
+  "order_id": 1,
+  "customer_id": 1,
+  "product": "Laptop",
+  "amount": 1200.5,
+  "status": "Shipped",
+  "changed_at": {
+    "$date": "2025-11-19T21:08:42.000Z"
+  },
+  "synced_at": {
+    "$date": "2025-11-19T20:01:06.188Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "691e221b11695351376b04e4"
+  },
+  "operation": "INSERT",
+  "table": "Orders",
+  "order_id": 2,
+  "customer_id": 1,
+  "product": "Mouse",
+  "amount": 150,
+  "status": "Pending",
+  "changed_at": {
+    "$date": "2025-11-19T23:01:30.000Z"
+  },
+  "synced_at": {
+    "$date": "2025-11-19T20:01:31.419Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "695a3d2526e9a423b71fe21c"
+  },
+  "operation": "INSERT",
+  "table": "Orders",
+  "order_id": 3,
+  "customer_id": 2,
+  "product": "Telefon",
+  "amount": 25000,
+  "status": "Pending",
+  "changed_at": {
+    "$date": "2026-01-04T13:12:51.000Z"
+  },
+  "synced_at": {
+    "$date": "2026-01-04T10:12:53.237Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "695a3d2526e9a423b71fe21d"
+  },
+  "operation": "INSERT",
+  "table": "Orders",
+  "order_id": 4,
+  "customer_id": 2,
+  "product": "Tablet",
+  "amount": 8000,
+  "status": "Pending",
+  "changed_at": {
+    "$date": "2026-01-04T13:12:51.000Z"
+  },
+  "synced_at": {
+    "$date": "2026-01-04T10:12:53.277Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "695a3d2526e9a423b71fe21e"
+  },
+  "operation": "UPDATE",
+  "table": "Orders",
+  "order_id": 3,
+  "customer_id": 2,
+  "product": "Telefon",
+  "amount": 25000,
+  "status": "Shipped",
+  "changed_at": {
+    "$date": "2026-01-04T13:12:51.000Z"
+  },
+  "synced_at": {
+    "$date": "2026-01-04T10:12:53.280Z"
+  }
+}]
